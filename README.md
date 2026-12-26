@@ -1,57 +1,86 @@
-# SonoMeasure — Clinical Ultrasound Measurement Suite
+![SonoMeasure: Clinical Ultrasound Measurement Suite cover](cover.png)
 
-![MATLAB](https://img.shields.io/badge/MATLAB-R2020b+-orange.svg)
-![License](https://img.shields.io/badge/License-MIT-blue.svg)
-![Domain](https://img.shields.io/badge/Domain-Clinical_Ultrasound-teal.svg)
-![Status](https://img.shields.io/badge/Status-Educational-green.svg)
+<div align="center">
 
-**SonoMeasure** is a modern MATLAB application for clinical-style ultrasound measurements and reporting.  
-It supports **fetal biometry** and **basic echocardiographic** measurements with a clean dashboard-style interface.
+# SonoMeasure: Clinical Ultrasound Measurement Suite
 
-> **Disclaimer**  
-> This is an educational and research prototype only.  
-> It is **not** a medical device and must **not** be used for clinical diagnosis or treatment decisions.
+**A MATLAB application for clinical-style ultrasound measurements and reporting: fetal biometry and basic echocardiography.**
+
+![Ultrasound](https://img.shields.io/badge/Domain-Clinical_Ultrasound-0f766e?style=for-the-badge)
+![MATLAB version](https://img.shields.io/badge/MATLAB-R2020b%2B-orange?style=for-the-badge)
+[![MATLAB](https://img.shields.io/badge/MATLAB-e16737?style=for-the-badge)](https://github.com/zanydruid6/SonoMeasure-Clinical-Ultrasound-Measurement-Suite)
+[![Stars](https://img.shields.io/github/stars/zanydruid6/SonoMeasure-Clinical-Ultrasound-Measurement-Suite?style=for-the-badge)](https://github.com/zanydruid6/SonoMeasure-Clinical-Ultrasound-Measurement-Suite/stargazers)
+[![Forks](https://img.shields.io/github/forks/zanydruid6/SonoMeasure-Clinical-Ultrasound-Measurement-Suite?style=for-the-badge)](https://github.com/zanydruid6/SonoMeasure-Clinical-Ultrasound-Measurement-Suite/forks)
+[![Last commit](https://img.shields.io/github/last-commit/zanydruid6/SonoMeasure-Clinical-Ultrasound-Measurement-Suite?style=for-the-badge)](https://github.com/zanydruid6/SonoMeasure-Clinical-Ultrasound-Measurement-Suite/commits)
+![Status](https://img.shields.io/badge/Status-Educational_%2F_Research-blue?style=for-the-badge)
+
+[Repository](https://github.com/zanydruid6/SonoMeasure-Clinical-Ultrasound-Measurement-Suite)
+
+</div>
 
 ---
+
+## Overview
+
+SonoMeasure is a modern MATLAB application for clinical-style ultrasound measurements and reporting. It supports **fetal biometry** and **basic echocardiographic** measurements through a clean, dark dashboard-style interface, with interactive calipers on real sample images and one-click report export.
 
 ## Features
 
-### Fetal Biometry
-- BPD, HC, AC, FL input
-- Estimated Fetal Weight using **Hadlock 4-parameter** formula
-- HC/AC ratio
-- Gestational age estimate from BPD
-- Automatic interpretation notes
+### Fetal biometry
 
-### Cardiac Measurements
-- LVIDd / LVIDs / IVS / LVPW
-- Fractional Shortening (FS)
-- Ejection Fraction (Teichholz formula)
-- End-diastolic volume, stroke volume
-- Relative wall thickness related notes
+- BPD, HC, AC, and FL input.
+- Estimated fetal weight using the **Hadlock 4-parameter** formula.
+- HC/AC ratio and gestational age estimate from BPD.
+- Automatic interpretation notes.
+
+### Cardiac measurements
+
+- LVIDd / LVIDs / IVS / LVPW input.
+- Fractional shortening (FS).
+- Ejection fraction by the **Teichholz** formula.
+- End-diastolic volume and stroke volume.
+- Relative wall thickness related notes.
 
 ### Tools
-- Interactive caliper (2-click distance measurement)
-- Real ultrasound sample images included
-- Synthetic phantoms as fallback
-- One-click clinical report export
-- Modern dark dashboard GUI
 
----
+- Interactive caliper: 2-click distance measurement on the image.
+- Real ultrasound sample images included (cardiac and fetal), with synthetic phantoms as fallback.
+- One-click clinical-style report export.
+- Modern dark dashboard GUI.
 
-## Requirements
+## Tech stack
 
-- MATLAB **R2020b** or newer (recommended R2022a+)
-- **Image Processing Toolbox**
+| Layer | Technology |
+|---|---|
+| Language | MATLAB R2020b or newer (R2022a+ recommended) |
+| Required toolbox | Image Processing Toolbox |
+| Entry points | `START_HERE.m`, `SonoMeasureApp.m` |
 
----
+## How to run
 
-## Quick Start
+The app code lives in the nested `SonoMeasure/SonoMeasure_Final` folder:
 
-1. Clone or download this repository
-2. Open MATLAB
-3. Navigate into the project folder
-4. Run:
+```bash
+git clone https://github.com/zanydruid6/SonoMeasure-Clinical-Ultrasound-Measurement-Suite.git
+```
+
+Then in MATLAB:
 
 ```matlab
+cd('SonoMeasure-Clinical-Ultrasound-Measurement-Suite/SonoMeasure/SonoMeasure_Final')
 START_HERE
+```
+
+Load a sample image, place calipers or enter measurements, review the calculated values and interpretation notes, then export the report.
+
+---
+
+## Author
+
+**Hafizur Rahman Chowdhury** ([@zanydruid6](https://github.com/zanydruid6))
+
+Medical Physics and Biomedical Instrumentation, Tampere University.
+
+## Disclaimer
+
+This project is for **educational and research use only**. It is not a medical device, is not clinically validated, and must not be used for clinical diagnosis, treatment planning, or patient-care decisions without independent verification by qualified professionals using commissioned, validated systems.
